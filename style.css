@@ -5309,3 +5309,68 @@ main p {
     object-fit: contain;
     display: block;
 }
+/* =====================================
+   DDL LOGO SIZE: ALL FIVE PAGES
+===================================== */
+
+.site-header .logo img,
+.site-header img.logo {
+    width: 230px !important;
+    height: auto !important;
+    max-height: 90px;
+    object-fit: contain;
+    display: block;
+}
+
+/* TABLETS */
+@media (max-width: 900px) {
+    .site-header .logo img,
+    .site-header img.logo {
+        width: 195px !important;
+        max-height: 80px;
+    }
+}
+
+/* MOBILE PHONES */
+@media (max-width: 600px) {
+    .site-header .logo img,
+    .site-header img.logo {
+        width: 170px !important;
+        max-height: 70px;
+    }
+}
+/* =====================================
+   DDL FOOTER LOGO: ALL FIVE PAGES
+===================================== */
+
+.site-footer img[alt*="logo" i] {
+    width: 270px !important;
+    max-width: 100%;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 18px;
+}
+
+/* Give the footer logo area enough room */
+.site-footer .footer-brand,
+.site-footer .footer-column:first-child {
+    min-width: 260px;
+}
+
+/* TABLETS */
+@media (max-width: 900px) {
+    .site-footer img[alt*="logo" i] {
+        width: 240px !important;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .site-footer img[alt*="logo" i] {
+        width: 220px !important;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
